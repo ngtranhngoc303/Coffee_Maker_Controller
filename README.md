@@ -23,5 +23,8 @@ designed and simulated in Digital.
 5. Implementation and simulation in Digital
 
 ## How to run
-Open `digital/[file].dig` in Digital (https://github.com/hneemann/Digital),
-set input G, and step the clock.
+Open `CoffeeMakerController.dig` in Digital, set input G, and step the clock.
+
+## Result
+See in file Coffee_Maker_Controller_Documentation.pdf
+
